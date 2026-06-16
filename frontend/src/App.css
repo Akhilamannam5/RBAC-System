@@ -1,0 +1,27 @@
+.App{
+  min-height:100vh;
+  background:#F8FAFC;
+}
+
+.container{
+  padding:20px;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  padding:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,#4F46E5,#06B6D4);
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:10px;
+}
+
+.btn-primary:hover{
+  opacity:.9;
+}
